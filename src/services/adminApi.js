@@ -1,7 +1,12 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:8080/api/admin";
-const ORDERS_URL = "http://localhost:8080/api/orders"; // direct order endpoints
+// const BASE_URL = "http://localhost:8080/api/admin";
+// const ORDERS_URL = "http://localhost:8080/api/orders"; // direct order endpoints
+const API_HOST = process.env.REACT_APP_API_BASE_URL;
+
+const BASE_URL = `${API_HOST}/api/admin`;
+const ORDERS_URL = `${API_HOST}/api/orders`;
+
 
 const adminApi = {
   // 🔹 Auth + Users
